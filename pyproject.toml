@@ -1,0 +1,22 @@
+[project]
+name = "hello_world"
+version = "0.1.0"
+description = "hello-world using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.8.1"
+]
+
+[project.scripts]
+kickoff = "hello_world.main:kickoff"
+run_crew = "hello_world.main:kickoff"
+plot = "hello_world.main:plot"
+run_with_trigger = "hello_world.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "flow"
